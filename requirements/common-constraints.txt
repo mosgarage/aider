@@ -106,7 +106,7 @@ filetype==1.2.0
     # via llama-index-core
 flake8==7.3.0
     # via -r requirements/requirements.in
-fonttools==4.59.0
+fonttools==4.61.0
     # via matplotlib
 frozenlist==1.7.0
     # via
