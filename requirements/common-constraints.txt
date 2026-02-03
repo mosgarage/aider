@@ -335,7 +335,7 @@ pillow==11.3.0
     #   matplotlib
     #   sentence-transformers
     #   streamlit
-pip==25.2
+pip==26.0
     # via pip-tools
 pip-tools==7.5.0
     # via -r requirements/requirements-dev.in
